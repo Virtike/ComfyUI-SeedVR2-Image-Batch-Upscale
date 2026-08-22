@@ -45,7 +45,7 @@ SeedVR2 model path:
 C:\Apps\ComfyUI_windows_portable\ComfyUI\models\SEEDVR2
 ```
 
-Also update the working folders if required:
+Also update/add the working folders if required - "Input" at a minimum:
 
 ```text
 Input\
